@@ -1,0 +1,36 @@
+.deals{
+    height: 70%;
+    width: 85%;
+    background-color: aquamarine;
+}
+.deals-description{
+    background-color: azure;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.deals-content{
+    display: flex;
+    flex-direction: column;
+    width: 35%;
+    height: 80%;
+    background-color: aqua;
+}
+
+.top{
+    background-color: bisque;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.unit-box{
+    background-color: white;
+    color: #484848;
+}
+
+.bottom{
+    display: flex;
+    flex-direction: column;
+}
+

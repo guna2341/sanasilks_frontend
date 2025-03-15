@@ -1,0 +1,9 @@
+.brands{
+    height: 80%;
+    width: 74%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:0%;
+}
+

@@ -1,0 +1,134 @@
+
+.banner{
+    font-family: 'Poppins', sans-serif;
+    height: 95%;
+    width: 68%;
+    display: flex;
+    gap: 2%;
+}
+
+.banner-img-container{
+    height: 100%;
+    width: 35%;
+    display: flex;
+    background-color:#E0E0E0;
+    align-items: end;
+    border-radius: 10px;
+   
+}
+
+.banner-img{
+    height:80%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    background-color: #E0E0E0;
+
+}
+
+.sale-container{
+    height: 100%;
+    width:50%;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.sales-img1-container{
+    height: 20%;
+    width:100%;
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    background-color: #E0E0E0;
+}
+
+.ultimate-sale{
+    height: 60%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.font-ultimate-container{
+    height: 15%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.font-ultimate{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    font-weight:bold;
+    color: #484848;
+}
+.font-sale-container{
+    height: 40%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.font-sale {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 130px;
+    font-weight: bold;
+    color: transparent; 
+    -webkit-text-stroke: black 1px;
+    
+}
+.font-newcollections-container{
+    height: 10%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.font-newcollections{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+
+}
+
+.ultimate-sale button{
+height: 80%;
+width:40%;
+border-radius: 10px;
+color: white;
+background-color: black;
+cursor: pointer;
+box-shadow: 0px 20px 35px  #D0D0D0;
+}
+
+.shopnow-btn-container{
+    height: 15%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    
+}
+
+.sales-img2-container{
+    height: 20%;
+    width:100%;
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    background-color: #f29e91;
+    
+}
+
