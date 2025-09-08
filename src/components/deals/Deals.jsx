@@ -25,8 +25,13 @@ export default function Deals() {
           <div className='unitbox-container'>
             {
              countdown.map((item)=>(
-              <div className='unit-box'>
+              <div className='unit-box' key={item.id}>
+                <div className='unit'>
                 {item.count}
+                 </div>
+                 <div className='unit-text'>
+                {item.unit}
+                </div>
               </div>
              ))
             }
